@@ -77,7 +77,7 @@ jobs:
       run: rustup component add clippy
     - name: Run checks
       run: |
-        cargo +nightly clippy ${{ matrix.features }} --all-targets --no-deps -- \
+        cargo +nightly clippy ${{ matrix.features }} --keep-going --all-targets --no-deps -- \
         -W clippy::pedantic \
         -W clippy::nursery \
         -W clippy::unwrap_used \
